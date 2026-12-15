@@ -9,6 +9,6 @@ Lenguajes de Programación 🚀
 
 ## Otros 🚀
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=gmail,outlook,=true)
+
 
 
