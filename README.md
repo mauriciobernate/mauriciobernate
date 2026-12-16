@@ -2,9 +2,9 @@
 
 
 Lenguajes de Programación 🚀 
-
-<img  src="Yorkie programador.png"  width="220"  >
-
+<div style="display: flex; justify-content: flex-end;">
+  <img  src="Yorkie programador.png"  width="220"  >
+</div>
 
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=cs,sqlserver,bootstrap,dotnet,visualstudio,vscode,&perline=)
 
