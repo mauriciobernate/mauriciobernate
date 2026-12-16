@@ -10,7 +10,7 @@ Lenguajes de Programación 🚀
 <br><br><br>
 ## Otros 🚀
 
-<img align="right" src="Programador.png" width="200"  ><br><br>
+<img align="right" src="Programador.png" width="180"  ><br><br>
 
 
 ## 🚀 About Me
