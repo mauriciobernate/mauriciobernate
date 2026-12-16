@@ -1,7 +1,9 @@
 ##  JOHAN MAURICIO BERNATE AYA 👋
 
 
-Lenguajes de Programación 🚀 
+Lenguajes de Programación 🚀
+
+A Programador aplicaciones de escritorio C# Sql Sever aplicaciones de escritorio
 
 <img align="right" src="Yorkie programador.png" width="200"  ><br><br>
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=cs,sqlserver,bootstrap,dotnet,visualstudio,vscode,&perline=)
