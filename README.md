@@ -3,7 +3,7 @@
 
 Lenguajes de Programación 🚀 
 
-  <img  src="Yorkie programador.png" style="display: block; margin-left: auto;"  width="220"  >
+  <img align="right" src="Yorkie programador.png" width="220"  >
 
 
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=cs,sqlserver,bootstrap,dotnet,visualstudio,vscode,&perline=)
