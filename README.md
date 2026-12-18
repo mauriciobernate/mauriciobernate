@@ -10,7 +10,7 @@ Programador aplicaciones de escritorio C# Sql Sever aplicaciones de escritorio
 - Minimarket
 - PuntoVenta
 - Restaurante
-- VENTAS Y INVENTARI
+- Ventas y Inventarios
 - ProcesoCRUD
 - Curso Base de datos
 
