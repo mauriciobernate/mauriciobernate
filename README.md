@@ -5,6 +5,12 @@ Lenguajes de Programación 🚀
 
 Programador aplicaciones de escritorio C# Sql Sever aplicaciones de escritorio
 
+- Minimarket
+- PuntoVenta
+- ProcesoCRUD
+- Curso Base de datos
+- Curso de Ecommerce
+
 <img align="right" src="Yorkie programador.png" width="200"  ><br><br>
 
 
